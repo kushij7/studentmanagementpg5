@@ -1,0 +1,4 @@
+student management:
+name: anu
+usn:123
+dept: cse
